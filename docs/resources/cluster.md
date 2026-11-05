@@ -19,10 +19,10 @@ resource "bluechip_cluster" "current" {
     namespace = "default"
   }
   spec {
-    project           = "pubg"
-    environment       = "dev"
-    organization_unit = "devops"
-    platform          = "pc"
+    project     = "pubg"
+    environment = "dev"
+    owner       = "devops"
+    platform    = "pc"
     pubg {
       infra = "common"
       site  = "devops"
@@ -86,11 +86,15 @@ Required:
 
 - `environment` (String)
 - `kubernetes` (Block List, Min: 1) (see [below for nested schema](#nestedblock--spec--kubernetes))
-- `organization_unit` (String)
 - `platform` (String)
 - `project` (String)
 - `pubg` (Block List, Min: 1) (see [below for nested schema](#nestedblock--spec--pubg))
 - `vendor` (Block List, Min: 1) (see [below for nested schema](#nestedblock--spec--vendor))
+
+Optional:
+
+- `organization_unit` (String, Deprecated)
+- `owner` (String)
 
 <a id="nestedblock--spec--kubernetes"></a>
 ### Nested Schema for `spec.kubernetes`

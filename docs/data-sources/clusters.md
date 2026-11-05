@@ -83,6 +83,7 @@ Read-Only:
 - `environment` (String)
 - `kubernetes` (List of Object) (see [below for nested schema](#nestedobjatt--items--spec--kubernetes))
 - `organization_unit` (String)
+- `owner` (String)
 - `platform` (String)
 - `project` (String)
 - `pubg` (List of Object) (see [below for nested schema](#nestedobjatt--items--spec--pubg))
